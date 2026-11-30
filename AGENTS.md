@@ -3,3 +3,5 @@ Keep the floating toolbar a centered single row/column with uniform square contr
 New sketches in an open folder and first normal saves of untitled sketches write directly to that folder without a picker; never intentionally overwrite an existing name. Save As remains explicit. New page background is raster content or transparency, not document metadata.
 Folder views must remain local-first. Thumbnail previews are generated lazily with bounded in-memory caching; never create thumbnail sidecars, upload images or persist previews in a browser database. Preserve view and density preferences.
 Flush lossless autosave before document switches; do not discard unsaved edits if write fails. Gallery cards stay square. Toolbar colour previews follow page inversion without changing stored raster colours.
+
+- Keep the deployed PWA manifest ID stable and unique to this app's Pages path; scope the worker and namespace caches/storage. Never use an origin-root ID for a subdirectory app.
